@@ -15,7 +15,7 @@ export const MenuMobile = ({ navlinks }: MenuMobileProps) => {
     return (
         <>
             <button
-                className="cursor-pointer" onClick={() => setMenuIsOpen(!menuIsOpen)}>
+                className="cursor-pointer flex items-center" onClick={() => setMenuIsOpen(!menuIsOpen)}>
 
                 <img src={IconMenu} alt="Ícone menu" />
             </button>

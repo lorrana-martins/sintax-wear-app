@@ -46,13 +46,13 @@ function RouteComponent() {
 
   return (
     <section className='container mb-10 pt-44 md:pt-54 pb-10 md:px-10'>
-      <nav className='text-black text-sm mb-15 ml-5'>
+      <nav className='text-black text-sm mb-15 md:mb-15 ml-5'>
         <Link to="/">Home</Link> / {""}
         <Link to="/products">Produtos</Link> / {""}
         <span className='font-semibold'>{filteredProduct?.name}</span>
       </nav>
 
-      <div className='flex justify-center gap-10'>
+      <div className='flex flex-col md:flex-row justify-center gap-10 p-3 md:p-0'>
         <img src={filteredProduct?.image} alt={filteredProduct?.name} className='w-125 bg-white rounded-2xl' />
 
         <div className='text-black'>
