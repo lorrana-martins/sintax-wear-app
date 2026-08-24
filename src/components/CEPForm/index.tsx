@@ -57,7 +57,7 @@ export const CEPForm = () => {
           <input
             type="text"
             placeholder="Insira seu CEP"
-            className={`border border-[#c0c0c0] rouded-md p-3 ${errors.cep ? "border-red-500" : ""}`}
+            className={`border border-[#c0c0c0] rounded-md p-3 ${errors.cep ? "border-red-500" : ""}`}
             {...register("cep")}
           />
           {errors.cep && (
